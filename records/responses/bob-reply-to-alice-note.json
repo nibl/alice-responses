@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "bob-reply-to-alice-note.json",
+  "type": "response",
+  "createdAt": "2026-02-01T14:30:00Z",
+  "updatedAt": "2026-02-01T14:30:00Z",
+  "originalPost": {
+    "url": "https://blog.mmq.re/article/the-red-balloon",
+    "title": "Notes on the open web",
+    "author": {
+      "name": "Alice Writer",
+      "url": "https://blog.mmq.re/about"
+    },
+    "contentType": "article"
+  },
+  "responsePost": {
+    "url": "https://blog.mmq.re/article/the-adventures-of-robin-hood?utm_source=respondo",
+    "title": "Why links still matter",
+    "author": {
+      "name": "Bob Reader",
+      "url": "https://blog.mmq.re/about"
+    },
+    "contentType": "blog",
+    "excerpt": "Ipsum nisl vitae congue proin proin sodales magna diam turpis in luctus sociosqu tortor ligula hac auctor cras laoreet massa diam lectus class sem euismod vitae felis risus turpis nunc eros sollicitudin tellus imperdiet malesuada habitant faucibus sociosqu congue donec quisque sit venenatis tortor felis bibendum rutrum inceptos primis etiam elementum augue felis pulvinar malesuada semper pharetra consequat sem aenean dapibus fusce dictumst conubia urna a massa quisque porttitor dolor lectus magna feugiat blandit platea tempor elit condimentum ac aliquet arcu aliquam tempor ullamcorper lacinia sapien himenaeos vestibulum fringilla tellus lacinia commodo sagittis facilisis dolor torquent interdum tempus dictumst mattis sem ad quis tincidunt sem vestibulum ipsum magna pretium mauris dapibus malesuada donec in fusce quis ipsum volutpat fermentum suscipit venenatis porta consequat massa eu tempus venenatis diam cras donec scelerisque eleifend ut vel convallis diam adipiscing dictum praesent sodales duis aliquam a etiam maecenas ut commodo aenean luctus convallis nec suspendisse pretium hac commodo ut feugiat etiam nisl himenaeos sollicitudin quam venenatis arcu interdum conubia iaculis proin faucibus felis senectus luctus eleifend senectus magna tristique ultricies praesent."
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "charlie-the-guest",
+  "type": "response",
+  "createdAt": "2026-12-30T23:25:25.909Z",
+  "updatedAt": "2026-12-30T23:25:25.909Z",
+  "originalPost": {
+    "url": "https://blog.mmq.re/article/the-red-balloon",
+    "title": "Notes on the open web",
+    "author": {
+      "name": "Alice Writer",
+      "url": "https://blog.mmq.re/about"
+    },
+    "contentType": "article"
+  },
+  "responsePost": {
+    "url": "https://expo.mmq.re/post/aliceeditor/the-guest-2014",
+    "title": "The Guest",
+    "author": {
+      "name": "Charlie",
+      "url": "https://expo.mmq.re/"
+    },
+    "contentType": "article",
+    "excerpt": "A test article"
+  }
+}

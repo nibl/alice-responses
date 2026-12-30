@@ -1,2 +1,1 @@
 # alice-responses
-# bob-responses

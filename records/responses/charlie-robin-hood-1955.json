@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "charlie-robin-hood-1955",
+  "type": "response",
+  "createdAt": "2026-12-30T23:41:44.345Z",
+  "updatedAt": "2026-12-30T23:41:44.345Z",
+  "originalPost": {
+    "url": "https://blog.mmq.re/article/the-red-balloon",
+    "title": "Notes on the open web",
+    "author": {
+      "name": "Alice Writer",
+      "url": "https://blog.mmq.re/about"
+    },
+    "contentType": "article"
+  },
+  "responsePost": {
+    "url": "https://expo.mmq.re/post/aliceeditor/the-adventures-of-robin-hood-1955",
+    "title": "Robin Hood 1955",
+    "author": {
+      "name": "Charlie",
+      "url": "https://expo.mmq.re/"
+    },
+    "contentType": "article",
+    "excerpt": "A test article about robin hood"
+  }
+}
